@@ -1,0 +1,11 @@
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+streamlit==1.68.0
+matplotlib==3.9.4
+seaborn==0.13.2
+ydata-profiling==4.18.1
+phik==0.12.5
+ipykernel==7.4.0
+ipywidgets==8.1.9
+setuptools==80.9.0
